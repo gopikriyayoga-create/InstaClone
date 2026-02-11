@@ -1,0 +1,145 @@
+{
+  "currentUser": {
+    "id": "user_101",
+    "username": "Cathrine_John",
+    "avatar": "https://i.pravatar.cc/150?img=5",
+    "bio": "Frontend Developer | React Lover"
+  },
+  "posts": [
+    {
+      "id": "post_1",
+      "userId": "user_101",
+      "username": "coder_jane",
+      "userImage": "https://i.pravatar.cc/150?img=5",
+      "postImage": "https://picsum.photos/600/600?random=11",
+      "caption": "Exploring the intricate details of Indian heritage. 🏛️",
+      "likes": 124,
+      "timestamp": "2024-03-20T10:30:00Z",
+      "location": "Jaipur, India"
+    },
+    {
+      "id": "post_2",
+      "userId": "user_102",
+      "username": "travel_mike",
+      "userImage": "https://i.pravatar.cc/150?img=12",
+      "postImage": "https://picsum.photos/600/600?random=22",
+      "caption": "The elegance of traditional silk. ✨",
+      "likes": 89,
+      "timestamp": "2024-03-21T14:45:00Z",
+      "location": "Kerala, India"
+    },
+    {
+      "id": "post_3",
+      "userId": "user_103",
+      "username": "nature_amy",
+      "userImage": "https://i.pravatar.cc/150?img=32",
+      "postImage": "https://picsum.photos/600/600?random=33",
+      "caption": "Sunsets hit different 🌅",
+      "likes": 201,
+      "timestamp": "2024-03-22T18:00:00Z",
+      "location": "Goa, India"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment_1",
+      "postId": "post_1",
+      "username": "dev_guy",
+      "text": "The architecture is absolutely stunning!"
+    },
+    {
+      "id": "comment_2",
+      "postId": "post_2",
+      "username": "photo_lover",
+      "text": "Beautiful colors 😍"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story_1",
+      "userId": "user_101",
+      "username": "coder_jane",
+      "userImage": "https://i.pravatar.cc/150?img=5",
+      "storyImage": "https://picsum.photos/300/500?random=41"
+    },
+    {
+      "id": "story_2",
+      "userId": "user_102",
+      "username": "travel_mike",
+      "userImage": "https://i.pravatar.cc/150?img=12",
+      "storyImage": "https://picsum.photos/300/500?random=42"
+    },
+    {
+      "id": "story_3",
+      "userId": "user_103",
+      "username": "nature_amy",
+      "userImage": "https://i.pravatar.cc/150?img=32",
+      "storyImage": "https://picsum.photos/300/500?random=43"
+    }
+  ],
+  "followers": [
+    {
+      "id": {
+        "id": "story_1",
+        "username": "coder_jane"
+      },
+      "username": "coder_jane"
+    },
+    {
+      "id": "story_1",
+      "userId": "user_101",
+      "username": "coder_jane",
+      "userImage": "https://i.pravatar.cc/150?img=5",
+      "storyImage": "https://picsum.photos/300/500?random=41"
+    },
+    {
+      "id": "story_1",
+      "userId": "user_101",
+      "username": "coder_jane",
+      "userImage": "https://i.pravatar.cc/150?img=5",
+      "storyImage": "https://picsum.photos/300/500?random=41"
+    },
+    {
+      "id": {
+        "id": "story_1",
+        "username": "coder_jane"
+      },
+      "username": "coder_jane"
+    },
+    {
+      "id": {
+        "id": "story_1",
+        "username": "coder_jane"
+      },
+      "username": "coder_jane"
+    },
+    {
+      "id": "story_1",
+      "userId": "user_101",
+      "username": "coder_jane",
+      "userImage": "https://i.pravatar.cc/150?img=5",
+      "storyImage": "https://picsum.photos/300/500?random=41"
+    },
+    {
+      "id": "story_1",
+      "userId": "user_101",
+      "username": "coder_jane",
+      "userImage": "https://i.pravatar.cc/150?img=5",
+      "storyImage": "https://picsum.photos/300/500?random=41"
+    },
+    {
+      "id": {
+        "id": "story_1",
+        "username": "coder_jane"
+      },
+      "username": "coder_jane"
+    },
+    {
+      "id": {
+        "id": "story_1",
+        "username": "coder_jane"
+      },
+      "username": "coder_jane"
+    }
+  ]
+}
