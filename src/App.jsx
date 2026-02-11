@@ -1,15 +1,13 @@
 import React from 'react'
 import Sidebar from './Sidebar'
-import Feed from './feed'
-import Suggestions from './suggestions'
-
-
+import Feed from './Feed'
+import Suggestions from './Suggestions'
 
 function App() {
   return (
     <div className='flex h-dvh'>
-      
-      <div className='w-50'><Sidebar/>
+      <div className='w-50'>
+        <Sidebar/>
       </div>
 
       <div className='w-260'>
@@ -19,7 +17,6 @@ function App() {
       <div className='w-110'>
         <Suggestions/>
       </div>
-
     </div>
   )
 }
